@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Cleaning Services</title>
+    <style>
+        :root {
+            --primary-blue: #0b3c6e;
+            --primary-green: #228b22;
+            --light-bg: #f4f7f6;
+            --dark-text: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark-text);
+            background-color: var(--light-bg);
+        }
+        header {
+            background-color: var(--primary-blue);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--primary-green);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #e0f7fa;
+            font-style: italic;
+        }
+        .contact-bar {
+            background-color: var(--primary-green);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+        .features div {
+            margin: 0.5rem 1rem;
+        }
+        h2.section-title {
+            text-align: center;
+            color: var(--primary-blue);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-green);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .price-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .price-card-header {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .price-card-header.green { background-color: var(--primary-green); }
+        .price-card-header.red { background-color: #d32f2f; }
+        .price-card-header.purple { background-color: #5e35b1; }
+        .price-card-header.orange { background-color: #f57c00; }
+        .price-card-header.teal { background-color: #00897b; }
+        
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+        .price-row:last-child {
+            border-bottom: none;
+        }
+        .price-value {
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+        footer {
+            background-color: var(--primary-blue);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #ff9800;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 50px;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #e68a00;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Professional Cleaning Services</h1>
+    <p>Cleaner Space. Healthier Life.</p>
+</header>
+
+<div class="contact-bar">
+    📞 Call Us Today! 6383785496 | ✉️ cleanspaceprofessionals@gmail.com
+</div>
+
+<div class="container">
+    <div style="text-align: center; margin-bottom: 2rem;">
+        <a href="tel:6383785496" class="cta-button">Book Your Service Now</a>
+        <p style="margin-top: 1rem; font-size: 1.1rem;">Serving [Your City & Surrounding Areas]</p>
+    </div>
+
+    <div class="features">
+        <div>✔️ Reliable Service</div>
+        <div>⏱️ On-Time Service</div>
+        <div>💲 Affordable Pricing</div>
+        <div>😊 Customer Satisfaction</div>
+        <div>🏆 Quality Service You Can Trust</div>
+    </div>
+
+    <div style="text-align: center;">
+        <h2 class="section-title">Our Expert Cleaning Services & Pricing</h2>
+    </div>
+
+    <div class="pricing-grid">
+        <div class="price-card">
+            <div class="price-card-header green">🛋️ Sofa Cleaning</div>
+            <div class="price-row"><span>3 Seater</span> <span class="price-value">RS 499</span></div>
+            <div class="price-row"><span>4 Seater</span> <span class="price-value">RS 600</span></div>
+            <div class="price-row"><span>5 Seater</span> <span class="price-value">RS 750</span></div>
+            <div class="price-row"><span>6 Seater</span> <span class="price-value">RS 800</span></div>
+            <div class="price-row"><span>7 Seater</span> <span class="price-value">RS 1000</span></div>
+            <div class="price-row"><span>8 Seater</span> <span class="price-value">RS 1100</span></div>
+            <div class="price-row"><span>9 Seater</span> <span class="price-value">RS 1200</span></div>
+            <div class="price-row"><span>10 Seater</span> <span class="price-value">RS 1300</span></div>
+            <div class="price-row"><span>11 Seater</span> <span class="price-value">RS 1500</span></div>
+            <div class="price-row"><span>12 Seater</span> <span class="price-value">RS 1600</span></div>
+        </div>
+
+        <div class="price-card">
+            <div class="price-card-header purple">🧻 Carpet Cleaning</div>
+            <div class="price-row"><span>Extra Small (Upto 25 SQ.FT)</span> <span class="price-value">RS 400</span></div>
+            <div class="price-row"><span>Small (25 - 50 SQ.FT)</span> <span class="price-value">RS 600</span></div>
+            <div class="price-row"><span>Medium (50 - 100 SQ.FT)</span> <span class="price-value">RS 800</span></div>
+            <div class="price-row"><span>Large (100 - 150 SQ.FT)</span> <span class="price-value">RS 900</span></div>
+        </div>
+
+        <div>
+            <div class="price-card" style="margin-bottom: 1.5rem;">
+                <div class="price-card-header">🛏️ Mattress Cleaning</div>
+                <div class="price-row"><span>Single Bed</span> <span class="price-value">RS 400</span></div>
+                <div class="price-row"><span>Double Bed</span> <span class="price-value">RS 700</span></div>
+            </div>
+
+            <div class="price-card">
+                <div class="price-card-header red">🪑 Dining Chair Cleaning</div>
+                <div class="price-row"><span>4 Seater</span> <span class="price-value">RS 400</span></div>
+                <div class="price-row"><span>5 Seater</span> <span class="price-value">RS 500</span></div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+
+    <div class="pricing-grid">
+        <div class="price-card">
+            <div class="price-card-header orange">🏠 Bed Room Cleaning</div>
+            <div class="price-row"><span>Per Room</span> <span class="price-value">RS 800</span></div>
+        </div>
+
+        <div class="price-card">
+            <div class="price-card-header teal">🌀 Fan Cleaning</div>
+            <div class="price-row"><span>Per Fan</span> <span class="price-value">RS 70</span></div>
+        </div>
+
+        <div class="price-card">
+            <div class="price-card-header">🪟 Window Cleaning</div>
+            <div class="price-row"><span>Per Window</span> <span class="price-value">RS 150</span></div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <h2>Cleaner Space. Healthier Life.</h2>
+    <p>Contact us at <strong>6383785496</strong> to schedule your professional cleaning.</p>
+    <p>&copy; 2024 Professional Cleaning Services. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
